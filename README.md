@@ -41,8 +41,9 @@ My work centers on understanding how and why businesses, markets, and people beh
 
 # 📂 Projects  
 
+- 📌 **Causal Inference Model**
+- 📌 **Dynamic Pricing Engine**
 - 📌 **Customer Value Forecasting System** 
-- 📌 **Dynamic Pricing Engine** 
 - 📌 **Market Segmentation & Consumer Behavior Analysis**
   
 ---
