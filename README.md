@@ -4,7 +4,7 @@
 
 I am specializing in data science, machine learning, econometrics, and causal inference for business and economic decisions.
 
-My interests lie in understanding how businesses, markets, and consumers behave, and how different quantitative methods support better decisions. I work with statistical modeling, predictive analytics, causal inference, and experimentation to identify patterns, understand relationships, estimate causal effects, and develop evidence-based solutions.
+My work centers on understanding how and why businesses, markets, and people behave the way they do. I use statistical modeling, predictive analytics, causal inference, and experimentation to identify patterns, understand relationships, estimate causal effects, and develop evidence-based solutions.
 
 ---
 
