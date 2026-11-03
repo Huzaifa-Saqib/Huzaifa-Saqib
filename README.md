@@ -1,17 +1,17 @@
 # 👋 Hi, I'm Huzaifa Saqib  
 
 🎓 BS Business Analytics Student at FAST University  
+🎯 Specializing in data science, machine learning, econometrics, and causal inference for business and economic decisions.
 
-I am specializing in data science, machine learning, econometrics, and causal inference for business and economic decisions.
-
-My work centers on understanding how and why businesses, markets, and people behave the way they do. I use statistical modeling, predictive analytics, causal inference, and experimentation to identify patterns, understand relationships, estimate causal effects, and develop evidence-based solutions.
+I combine machine learning, causal inference, and experimentation to understand complex systems,
+markets, and people, allowing me to uncover patterns, isolate causal effects, and develop evidence-based solutions.
 
 ---
 
 # 🚀 About Me  
 
 - 🎯 Aspiring Data Scientist with a strong interest in machine learning and statistical analysis
-- 🧪 Core focus on experimentation, predictive modeling and causal analysis
+- 🧪 Core focus on experimentation and causal analysis
 - 🔬 Interested in business and economic decision-making
 
 ---
