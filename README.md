@@ -42,7 +42,7 @@ markets, and people, allowing me to uncover patterns, isolate causal effects, an
 # 📂 Projects  
 
 - 📌 **Causal Inference Model**
-- 📌 **Dynamic Pricing Engine**
+- 📌 **Price Optimization Engine**
 - 📌 **Customer Value Forecasting System** 
 - 📌 **Market Segmentation & Consumer Behavior Analysis**
   
