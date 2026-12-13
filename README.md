@@ -3,16 +3,16 @@
 🎓 BS Business Analytics Student at FAST University  
 🎯 Specializing in data science, machine learning, econometrics, and causal inference for business and economic decisions.
 
-I combine machine learning, causal inference, and experimentation to understand complex systems,
+I combine machine learning, causal inference, and econometrics to understand complex systems,
 markets, and people, allowing me to uncover patterns, isolate causal effects, and develop evidence-based solutions.
 
 ---
 
 # 🚀 About Me  
 
-- 🎯 Aspiring Data Scientist with a strong interest in machine learning and statistical analysis
-- 🧪 Core focus on experimentation and causal analysis
-- 🔬 Interested in business and economic decision-making
+- 🎯 Aspiring Researcher and Data Scientist
+- 🧪 Core focus on econometrics and causal analysis
+- 🔬 Interested in developing business and economic solutions
 
 ---
 
@@ -39,10 +39,10 @@ markets, and people, allowing me to uncover patterns, isolate causal effects, an
 
 ---
 
-# 📂 Projects  
+# 📂 Research Paper & Projects  
 
-- 📌 **Causal Inference Model**
-- 📌 **Price Optimization Engine**
+- 📌 **Another Look at Private Ownership and Electricity Losses** (Research Paper)
+- 📌 **Dynamic Price Optimization Engine**
 - 📌 **Customer Value Forecasting System** 
 - 📌 **Market Segmentation & Consumer Behavior Analysis**
   
@@ -50,13 +50,13 @@ markets, and people, allowing me to uncover patterns, isolate causal effects, an
 
 # 📚 Currently Learning  
 
-- Advanced Python    
+- Advanced Python, STATA, and R    
 - Statistical Modeling & Machine Learning 
-- Causal Inference & Experimentation 
+- Causal Inference & Econometrics 
   
 ---
 
 # 🤝 Connect With Me  
 
-- 💼 Open to collaborations, internships, and opportunities in data science, analytics, and research  
+- 💼 Open to collaborations, and opportunities in research and internships.
 - 🌱 Always exploring ways to combine machine learning, causal inference, and economic thinking to investigate real-world problems and generate evidence-based insights.
