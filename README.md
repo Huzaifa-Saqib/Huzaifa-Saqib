@@ -28,6 +28,7 @@ I combine machine learning, causal inference, and econometrics to understand com
 - Pandas, NumPy, Scikit-learn, Matplotlib 
 - SQL
 - C++
+- Stata
 
 ## 🤖 Machine Learning & Statistics  
 - Regression
@@ -49,7 +50,7 @@ I combine machine learning, causal inference, and econometrics to understand com
 
 # 📚 Currently Learning  
 
-- Advanced Python, STATA, and R    
+- Advanced Python, Stata, and R    
 - Statistical Modeling & Machine Learning 
 - Causal Inference & Econometrics 
   
@@ -57,5 +58,5 @@ I combine machine learning, causal inference, and econometrics to understand com
 
 # 🤝 Connect With Me  
 
-- 💼 Open to collaborations, and opportunities in research and internships.
+- 💼 Open to collaborations and opportunities in research and internships.
 - 🌱 Always exploring ways to combine machine learning, causal inference, and economic thinking to investigate real-world problems and produce evidence-based insights.
